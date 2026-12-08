@@ -1,0 +1,8 @@
+git+https://github.com/aertslab/pycisTopic.git@787ce422a37f5975b0ebb9e7b19eeaed44847501
+anndata
+pandas
+numpy<2
+polars
+matplotlib
+PyMuPDF==1.24.11
+Pillow

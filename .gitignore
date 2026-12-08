@@ -1,0 +1,11 @@
+/input_data/
+/manifests/
+/_runs/
+/_preparation/
+/.r/
+**/results/
+**/__pycache__/
+*.py[cod]
+*.partial
+.Rhistory
+.RData

@@ -1,0 +1,11 @@
+# Recovered original Conda runtime: Python3.12.11.
+# Native Conda Torch2.7.1 build; a pip Torch/Python3.10 overlay is not the original binary stack.
+numpy==2.2.6
+scipy==1.16.0
+scanpy==1.11.2
+anndata==0.11.4
+scikit-learn==1.7.0
+torch==2.7.1
+torch-optimizer==0.3.0
+pytorch-ranger==0.1.1
+git+https://github.com/mcgilldinglab/scCobra.git@6c8ce8e3f294d9b081e5f229c1082b78960bc31c
