@@ -40,12 +40,3 @@ mouse SMC multiome and human SMC knockdown bulk RNA-seq datasets. For the
 bulk dataset, use the original provider reference and merged,
 duplicate-marked BAMs for the featureCounts step. Public cohorts start
 from their deposited counts or expression matrices.
-
-## Pathway enrichment
-
-For the mouse multiome cluster-specific analysis (Fig. 7H), the C3- and
-C6-specific upregulated gene lists were submitted manually to
-[ToppFun](https://toppgene.cchmc.org/) on 2025-05-21 with the default background.
-
-For Fig. S20, `step10a_run_toppfun_api.py` submits the ortholog-mapped
-upregulated gene lists to the ToppFun API using the service's current annotations.
